@@ -10,3 +10,10 @@ class JiraGetWorklogTool(Tool):
     def execute(self, issue_id: str) -> dict:
         """Возвращает список записей трудозатрат по задаче (автор, время, комментарий)"""
         pass
+    def get_name(self) -> str:
+        return "jira_get_worklog"  # Имя, под которым инструмент зарегистрирован в ToolRouter
+
+    def get_description(self) -> str:
+        return (
+            "Ищет задачи в Jira по JQL-запросу. "
+        )

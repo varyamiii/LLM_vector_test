@@ -10,3 +10,11 @@ class JiraGetAgileBoardsTool(Tool):
     def execute(self) -> dict:
         """Возвращает список досок (Scrum/Kanban) с их ID и типами"""
         pass
+
+    def get_name(self) -> str:
+        return "jira_get_agile_boards"  # Имя, под которым инструмент зарегистрирован в ToolRouter
+
+    def get_description(self) -> str:
+        return (
+            "Ищет задачи в Jira по JQL-запросу. "
+        )

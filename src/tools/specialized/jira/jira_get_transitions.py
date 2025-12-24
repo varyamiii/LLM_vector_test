@@ -10,3 +10,11 @@ class JiraGetTransitionsTool(Tool):
     def execute(self, issue_id: str) -> dict:
         """Возвращает список переходов (например, 'To Do → In Progress') и их параметры"""
         pass
+    
+    def get_name(self) -> str:
+        return "jira_get_transitions"  # Имя, под которым инструмент зарегистрирован в ToolRouter
+
+    def get_description(self) -> str:
+        return (
+            "Ищет задачи в Jira по JQL-запросу. "
+        )

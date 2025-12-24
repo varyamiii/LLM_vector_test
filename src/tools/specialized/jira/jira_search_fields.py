@@ -10,3 +10,11 @@ class JiraSearchFieldsTool(Tool):
     def execute(self, query: str) -> dict:
         """Ищет кастомные поля по названию и возвращает их конфигурацию"""
         pass
+    
+    def get_name(self) -> str:
+        return "jira_search_fields"  # Имя, под которым инструмент зарегистрирован в ToolRouter
+
+    def get_description(self) -> str:
+        return (
+            "Ищет задачи в Jira по JQL-запросу. "
+        )

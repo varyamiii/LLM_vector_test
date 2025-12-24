@@ -10,3 +10,11 @@ class JiraBatchGetChangelogsTool(Tool):
     def execute(self, issue_ids: list) -> dict:
         """Возвращает историю изменений для нескольких задач за один запрос"""
         pass
+
+    def get_name(self) -> str:
+        return "jira_batch_get_changelogs"  # Имя, под которым инструмент зарегистрирован в ToolRouter
+
+    def get_description(self) -> str:
+        return (
+            "Ищет задачи в Jira по JQL-запросу. "
+        )
